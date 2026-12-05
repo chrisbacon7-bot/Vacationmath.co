@@ -29,7 +29,7 @@
 
   var D = {
     disney: {
-      ticket: "1-day 1-park about $119–209 before 6.5% tax (Animal Kingdom floor to Magic Kingdom peak). Hopper and Lightning Lane are separate.",
+      ticket: "1-day 1-park about $119–$229 before 6.5% tax (Animal Kingdom floor to Magic Kingdom peak). Hopper and Lightning Lane are separate.",
       stay: tiers(
         [
           "Pop Century — Value on the Skyliner, often about $150–250 a night before tax. The gondola reaches Hollywood Studios and Epcot; Magic Kingdom is a bus.",
@@ -72,15 +72,15 @@
       ),
       do: tiers(
         [
-          "Magic Kingdom as one park day — a 1-day ticket is about $119–209 before 6.5% tax. No Park Hopper on this day.",
+          "Magic Kingdom as one park day — a 1-day ticket is about $119–$229 before 6.5% tax. No Park Hopper on this day.",
           "Disney Springs at night — $0 admission. Dinner there is food, not a park ticket.",
           "Skyliner resort-hop after 4 p.m. — $0 extra. Resort guests ride the gondola on the room they already booked.",
           "A pool afternoon at Pop Century or Caribbean Beach — $0 beyond the room you already booked."
         ],
         [
-          "Hollywood Studios or Epcot on the Skyliner day — the same 1-day ticket band, about $119–209.",
+          "Hollywood Studios or Epcot on the Skyliner day — the same 1-day ticket band, about $119–$229.",
           "Animal Kingdom with lunch at Satu'li Canteen — the park ticket plus about $14–18 for that lunch.",
-          "Lightning Lane Multi Pass on a peak Magic Kingdom or Studios day — the calculator uses about $16–32 a person. Posted peaks have run near $45.",
+          "Lightning Lane Multi Pass on a peak Magic Kingdom or Studios day — the calculator uses $27 a person. Posted peaks have run near $45.",
           "A second single-park ticket instead of Hopper. Hopper in the calculator is about $65–105 a ticket."
         ],
         [
@@ -96,7 +96,7 @@
           line("Lodging", "Caribbean Beach at about $360 a night × 4 = $1,440 before Florida’s 12.5% lodging tax. That sits inside the $280–450 Moderate band."),
           line("Food", "About $70 a person × 2 × 4 days = $560. That sits inside $55–85 a person, with grocery breakfast and one table."),
           line("Transit", "$0 on resort buses and the Skyliner. Driving to a park gate is about $35 a day, and this example does not pay it."),
-          line("Tickets", "Three 1-day tickets at about $149 × 2 people = $894 before 6.5% tax. $149 sits inside the $119–209 date range.")
+          line("Tickets", "Three 1-day tickets at about $149 × 2 people = $894 before 6.5% tax. $149 sits inside the $119–$229 date range.")
         ],
         "A park day is the room ($360) plus food for two ($140) plus two 1-day tickets ($298): about $800 before tax. A pool day drops the tickets.",
         "4-night trip",
@@ -107,15 +107,15 @@
         "6.5% sales tax on tickets and on Lightning Lane",
         "$35 a day to park at the gate if you drive; resort guests do not pay that",
         "MCO transfer — Magical Express is gone; the calculator uses about $130 round trip for a family of 4",
-        "Lightning Lane about $16–32 a person (posted peaks near $45) and Memory Maker about $185 if you add them at the gate"
+        "Lightning Lane about $15–$45 a person before tax (posted peaks near $45) and Memory Maker about $185 if you add them at the gate"
       ],
       book: [
-        "Park tickets and the on-property hotel before you fly — a 1-day 1-park ticket is about $119–209 before 6.5% tax",
-        "Lightning Lane Multi Pass on Magic Kingdom or Hollywood Studios in a peak week — about $16–32 a person in the calculator",
+        "Park tickets and the on-property hotel before you fly — a 1-day 1-park ticket is about $119–$229 before 6.5% tax",
+        "Lightning Lane Multi Pass on Magic Kingdom or Hollywood Studios in a peak week — $27 a person in the calculator; captured 2026 dates about $15–$45 before tax",
         "One table if you want it — California Grill, Space 220, or a character breakfast (often about $45–75) sell out",
         "MCO transfer (Mears or rideshare), about $130 round trip for a family of 4 in the calculator. Magical Express is gone"
       ],
-      sources: ["Walt Disney World ticket pages: 1-day 1-park about $119–209 for 2026 before tax", "Theme-park parking listed at $35 standard"]
+      sources: ["Walt Disney World ticket pages: 1-day 1-park about $119–$229 for 2026 before tax", "Theme-park parking listed at $35 standard"]
     },
     anaheim: {
       ticket: "1-day 1-park is date-tiered, about $104 on the cheapest days and above $200 on the busiest. The theme-park table uses about $130 mid-season. Hopper is separate.",

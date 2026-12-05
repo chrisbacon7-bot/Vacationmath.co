@@ -1,6 +1,6 @@
 /**
  * Vacation Math — Affiliate / apply-link resolver
- * Verified card terms: August 28, 2026. Re-verify quarterly.
+ * Verified card terms: December 5, 2026. Re-verify quarterly. Affiliates stay off.
  *
  * HOW TO TURN ON KICKBACKS:
  * 1. Get approved at CardRatings (https://www.cardratings.com/affiliate.html)
@@ -15,7 +15,7 @@
     // AFFILIATES_LIVE. Keep false until real tracking URLs exist in urls below.
     enabled: false,
     network: "none",
-    verifiedLabel: "August 28, 2026",
+    verifiedLabel: "December 5, 2026",
     disclosureUrl: "/disclosures",
     urls: {
       csp: "", csr: "", venturex: "", venture: "", amexgold: "", bilt: "",

@@ -1,6 +1,8 @@
 /**
  * Vacation Math — Credit Card catalog
- * Verified August 28, 2026 from each issuer's official page.
+ * Public offers re-checked December 5, 2026 on issuer pages for
+ * Sapphire Preferred, Sapphire Reserve, Venture, Venture X, Freedom Unlimited,
+ * Discover it Miles, Wells Fargo Autograph, Citi Strata Premier, and Amex Gold.
  * Re-verify quarterly. See refresh playbook.
  *
  * 18 live cards. Citi Custom Cash is kept as available:false (closed to new
@@ -22,22 +24,28 @@
 (function (g) {
   "use strict";
 
-  // -- Verified August 28, 2026 offers --
+  // -- Public offers re-checked December 5, 2026 --
   var CARDS = {
     csp: {
       id: "csp",
       name: "Chase Sapphire Preferred",
       issuer: "Chase",
       annualFee: 95,
-      bonus: { points: 75000, spend: 5000, months: 3, dollarValue: 938 }, // 75k * 1.25¢ portal
+      bonus: {
+        points: 75000,
+        spend: 5000,
+        months: 3,
+        dollarValue: 750, // 75k * 1¢ Chase Travel floor for points earned after Oct 26, 2025
+        copy: "75,000 points after $5,000 in 3 months, scored at the 1¢ Chase Travel floor ($750). Points Boost on select bookings is not included. The old 1.25¢ portal rate applies only to points earned before October 26, 2025, through October 26, 2027."
+      },
       earn: "5x Chase Travel, 3x dining, 3x gas/EV/vacation homes, 3x streaming + online grocery, 2x other travel, 1x else",
-      pointValue: 1.25, // ¢ per point via Chase Travel portal
+      pointValue: 1.0, // ¢ per point, Chase Travel base rate on new points
       networkPerks: "$100 Chase Travel hotel credit, trip insurance, primary rental car coverage, no foreign transaction fees",
       bestFor: "Flexible travel — transferable points to airlines + hotels",
       url: "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
       affiliateUrl: "",
       valueFn: function (tripCost) {
-        var bonus = 938; // verified portal value of 75k pts
+        var bonus = 750; // 75k at the 1¢ Chase Travel floor. Points Boost is not scored.
         var hotelCredit = 100; // Chase Travel hotel credit (was $50; $100 as of Aug 28, 2026)
         var trip = Math.min(tripCost, 6000) * 0.025;
         return Math.round(bonus + hotelCredit + trip);
@@ -49,15 +57,21 @@
       name: "Chase Sapphire Reserve",
       issuer: "Chase",
       annualFee: 795,
-      bonus: { points: 100000, spend: 6000, months: 3, dollarValue: 1250 }, // 100k * 1.25¢ Chase Travel floor
+      bonus: {
+        points: 100000,
+        spend: 6000,
+        months: 3,
+        dollarValue: 1000, // 100k * 1¢ Chase Travel floor. Chase advertises up to $2,000 on select Points Boost bookings.
+        copy: "100,000 points after $6,000 in 3 months, scored at the 1¢ Chase Travel floor ($1,000). Chase advertises up to $2,000 on select Points Boost flights and hotels. That upside is not scored. A 1.5¢ portal rate remains only on points earned before October 26, 2025, through October 26, 2027, for cards that still have it."
+      },
       earn: "8x Chase Travel, 4x flights+hotels booked direct, 3x dining, 1x else",
-      pointValue: 1.25,
+      pointValue: 1.0,
       networkPerks: "$300 travel credit, Priority Pass + Chase Sapphire Lounges, $300 OpenTable dining credit (narrow restaurant list), trip insurance, no FTF",
       bestFor: "Frequent travelers who'll actually use the $300 travel credit and lounges",
       url: "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
       affiliateUrl: "",
       valueFn: function (tripCost) {
-        var bonus = 1250;
+        var bonus = 1000; // 100k at the 1¢ floor. Points Boost (up to 2¢) is not scored.
         var travelCredit = 300;
         var diningCredit = 150; // conservative slice of the $300 OpenTable credit
         var trip = Math.min(tripCost, 6000) * 0.025;
@@ -92,16 +106,17 @@
       issuer: "Capital One",
       annualFee: 95,
       bonus: { points: 75000, spend: 4000, months: 3, dollarValue: 750 },
-      earn: "5x hotels/cars via Capital One Travel, 2x everything else",
+      earn: "5x hotels, vacation rentals, and cars via Capital One Travel, 2x everything else",
       pointValue: 1.0,
-      networkPerks: "Global Entry/TSA credit, no FTF, transferable miles",
+      networkPerks: "Limited-time $300 Capital One Travel credit for hotels and vacation rentals in the first cardholder year (on the issuer page December 5, 2026), Global Entry/TSA credit, no foreign transaction fees, transferable miles",
       bestFor: "Simple flat-rate travel rewards with a strong bonus",
       url: "https://www.capitalone.com/credit-cards/venture/",
       affiliateUrl: "",
       valueFn: function (tripCost) {
         var bonus = 750;
+        var stayCredit = 300; // limited-time first-year Capital One Travel hotel/vacation-rental credit, issuer page Dec 5, 2026
         var trip = Math.min(tripCost, 6000) * 0.02;
-        return Math.round(bonus + trip - 95);
+        return Math.round(bonus + stayCredit + trip - 95);
       }
     },
 
@@ -115,7 +130,7 @@
         spend: 0,
         months: 0,
         dollarValue: 0,
-        copy: "Welcome bonus is personalized. No single public amount is scored — confirm the offer Amex shows you."
+        copy: "Public page, December 5, 2026: as high as 100,000 Membership Rewards points after $8,000 in the first 6 months. The amount is personalized and may be lower or unavailable, so it is not scored."
       },
       earn: "4x restaurants + groceries (US), 3x flights, 2x prepaid hotels via Amex Travel",
       pointValue: 1.25, // conservative MR floor, not TPG transfer value

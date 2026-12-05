@@ -20,7 +20,7 @@
       sources: ["calc-data.js DISNEY", "plan-data.js disney 12.5%", "blog disney-fall-room-promo Osceola 13.5%"],
       room: "Moderate low/avg/high $280/$350/$550 before tax. Value $150–307. Page band $280–450.",
       food: "Party-of-4 dining light $130, typical $215, heavy $320. Per person with groceries about $55–85.",
-      ticket: "1-day 1-park $119–209. Hopper add-on about $65–105 (table uses $89). Multi Pass actuals $16–32; table uses $27.",
+      ticket: "1-day 1-park $119–$229. Hopper add-on about $65–105 (table uses $89). Multi Pass captures in the second half of 2026 ran about $15–$45 before tax; table uses $27.",
       tax: "Say Florida lodging tax ~12.5% and ticket sales tax 6.5%. All-Star resorts in Osceola County are 13.5%. Do not write Orange County on this page — readers hear Anaheim.",
       facts: [
         "Skyliner from Pop, Art of Animation, Caribbean Beach, and Riviera reaches Hollywood Studios and Epcot, not Magic Kingdom.",
