@@ -19,8 +19,10 @@ NEXT = "October 2026"
 # (section, label, value, as-of, source name, source url)
 ROWS = [
  ("Road trip and driving", [
-  ("National average gas price", f"${D['ROADTRIP']['avgGasPrice']:.2f}/gal", "Oct 20, 2026",
-   "AAA Fuel Prices", "https://gasprices.aaa.com/"),
+  ("National average gas price", f"${D['ROADTRIP']['avgGasPrice']:.2f}/gal", "Dec 5, 2026",
+   "AAA Fuel Prices ($3.4795)", "https://gasprices.aaa.com/"),
+  ("First checked bag, each way", f"${D['ROADTRIP']['avgBagFeePerWay']}", "Dec 5, 2026",
+   "Delta baggage fees", "https://www.delta.com/us/en/baggage/overview"),
   ("IRS standard mileage rate", f"{D['ROADTRIP']['irsBusinessRate']*100:.1f}&cent;/mi", "Jul 1&ndash;Dec 31, 2026",
    "IRS standard mileage rates", "https://www.irs.gov/tax-professionals/standard-mileage-rates"),
   ("Wear and tear (non-fuel, per mile)", f"${D['ROADTRIP']['wearPerMile']:.2f}/mi", "2025 edition",
@@ -294,7 +296,7 @@ html = f'''<!doctype html>
   </div>
 </footer>
 
-<script src="site-nav.js?v20260531a"></script>
+<script src="site-nav.js?v20261205a"></script>
 <script src="analytics.js" defer></script>
 <script src="main.js" defer></script>
 </body>
