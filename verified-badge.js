@@ -10,8 +10,8 @@
   "use strict";
 
   // ---- Update this when data is refreshed ----
-  var VERIFIED_LABEL = "2026 pricing data · updated September";
-  var NEXT_REFRESH = "October 2026";
+  var VERIFIED_LABEL = "Key figures spot-checked December 5, 2026";
+  var NEXT_REFRESH = "March 2027";
   // ---------------------------------------------
 
   function badgeHtml() {

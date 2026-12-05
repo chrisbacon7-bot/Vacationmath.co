@@ -375,7 +375,7 @@
       +   top3.map(function (r, i) { return renderRankedCard(r, i, spendingStyle, perks); }).join('')
       + '</div>'
       + '<div class="cf-disclosure">'
-      +   '<p><strong>How this works.</strong> We score every card in our 18-card catalog against where you actually spend and the perks you marked as priorities, then filter by your annual fee tolerance. Point values are conservative — 1¢ floor on Amex MR, real portal rates on Chase. We do not assume aspirational redemptions. The dollar figure is a model, not a live bonus. ' + affiliateDisclosureLine() + ' Card terms last reviewed September 24, 2026. If an issuer renamed a product, the issuer page wins. <a href="/disclosures">Affiliate disclosure</a>. <a href="/points">Value a redemption</a> · <a href="/funding">Weekly savings</a>.</p>'
+      +   '<p><strong>How this works.</strong> We score every card in our 18-card catalog against where you actually spend and the perks you marked as priorities, then filter by your annual fee tolerance. Point values are conservative — 1¢ floor on Amex MR, real portal rates on Chase. We do not assume aspirational redemptions. The dollar figure is a model, not a live bonus. ' + affiliateDisclosureLine() + ' Card terms last reviewed December 5, 2026. If an issuer renamed a product, the issuer page wins. <a href="/disclosures">Affiliate disclosure</a>. <a href="/points">Value a redemption</a> · <a href="/funding">Weekly savings</a>.</p>'
       + '</div>';
 
     container.innerHTML = html;

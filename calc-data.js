@@ -1,7 +1,7 @@
 /* =====================================================================
    Vacation Math — Shared calculator data
-   All numbers updated August 28, 2026 (Q4/September refresh). Estimates built from published pricing, not live quotes. Sources cited at /sources.html
-   Next scheduled refresh: October 2026.
+   Spot-checked December 5, 2026. Estimates built from published pricing, not live quotes. Sources cited at /sources.html
+   Next scheduled refresh: March 2027. Rows not re-checked on that date keep their earlier source notes.
    ===================================================================== */
 (function (global) {
   "use strict";
@@ -23,12 +23,12 @@
     },
     // Per person per day, base ticket (1-park). Avg = NerdWallet ~$160 mid-season.
     tickets: {
-      low: 119,  // Disney's advertised "from" price (Animal Kingdom, off-peak) - official ticket page Aug 2026
-      avg: 160,  // mid-season blended average across four parks
-      high: 209  // Nov-Dec 2026 peak, Magic Kingdom (2027 dates now top out at $219)
+      low: 119,  // Cheapest date on Disney's calendar as captured Dec 5, 2026 (Aug 17, 2027, cheapest park). RopeDrop, reading Disney's ticket calendar.
+      avg: 160,  // Planning mid. Not a December 2026 quote — those dates start higher. Left as the shoulder blend; not recomputed on Dec 5.
+      high: 229  // Highest 1-day, 1-park adult price on Disney's calendar Dec 5, 2026–Dec 31, 2027: $229 at Magic Kingdom and EPCOT on Dec 25, 2027. RopeDrop capture of Disney's calendar, Dec 5, 2026. Before tax.
     },
     parkHopperPerTicket: 89,     // Per-ticket add-on. Published 2026 range $65-$105; $89 is the 2027 mid example. Prior $198 double-counted.
-    lightningLanePerDay: 27,     // Lightning Lane Multi Pass per person per day. Confirmed Aug 2026 actuals $16-$32 (MK $23-32, EPCOT $18-24, DHS $22-27, AK $16-17); $27 is the high end of the blended average.
+    lightningLanePerDay: 27,     // Planning blend, not a quote. SupaPark's Jun 21–Dec 4, 2026 log ran about $15–$45 before tax. Whistle While You Work's Dec 5–26, 2026 window was $22–$45 (MK $32–$45). Confirm the date in My Disney Experience.
     childTicketDiscount: 5,      // ~$5 off adult price for kids 3-9
     // Dining per party of 4 per day, by style
     dining: {
@@ -75,7 +75,7 @@
     //          Princess official Plus/Premier terms, MSC package pricing - all verified Aug 2026
     drinkPackagePerLine: {
       msc:      { unlimited: 86,  soda: 13 },  // Premium Extra, pre-cruise ($85-88 range)
-      carnival: { unlimited: 84,  soda: 11 },  // CHEERS $69.95 pre-cruise + 20% = ~$83.94
+      carnival: { unlimited: 72,  soda: 11 },  // CHEERS starting at $59.99/person/day before a 20% service charge (~$72 all-in at that floor). Carnival.com CHEERS page, Dec 5, 2026. Dynamic by sailing since Dec 1, 2026 — this is the published floor, not every sailing.
       royal:    { unlimited: 105, soda: 12 },  // Deluxe Beverage, typical all-in ($63-120 + 18%)
       ncl:      { unlimited: 54,  soda: 14 },  // Unlimited Open Bar $45 + 20%. Free at Sea service charge is $28.50 separately.
       princess: { unlimited: 65,  soda: 13 },  // Princess Plus ($70 Sphere class)
@@ -101,7 +101,7 @@
   };
 
   // ----------------------------------------------------------------
-  // CARD DATA (verified August 2026)
+  // CARD DATA (issuer pages re-checked December 5, 2026 for the public offers below)
   // Sources: issuer official pages, The Points Guy current-offer pages Aug 2026,
   //          NerdWallet, Doctor of Credit
   // 2026 product changes reflected: Chase Sapphire Preferred refresh (Jun 15, 2026),
@@ -116,19 +116,19 @@
       minSpend: 5000, spendWindowMonths: 3,
       currency: "Chase UR",
       cppCash: 0.01, cppPortal: 0.01, cppTransfer: 0.015,
-      mults: { dining: 3, groceries: 1, gas: 1, travel: 2, other: 1 },
-      perks: "Primary rental CDW, $50 hotel credit. Conservative transfer floor (FM RRV).",
+      mults: { dining: 3, groceries: 1, gas: 3, travel: 2, other: 1 },
+      perks: "Primary rental CDW, $100 Chase Travel hotel credit. Gas stations are 3x. In-store groceries stay 1x; online grocery is 3x and is not this field. Portal floor on new points is 1¢.",
       bestFor: "Family that travels 1-2x/year"
     },
     {
       id: "amex_gold", name: "Amex Gold",
       annualFee: 325,
-      bonusPoints: 100000,
+      bonusPoints: 0, // Public ceiling is as high as 100k after $8,000 in 6 months. Personalized. Not scored.
       minSpend: 8000, spendWindowMonths: 6,
       currency: "Amex MR",
       cppCash: 0.006, cppPortal: 0.01, cppTransfer: 0.015,
       mults: { dining: 4, groceries: 4, gas: 1, travel: 3, other: 1 },
-      perks: "$120 dining, $120 Uber credits (require enrollment)",
+      perks: "$120 dining, $120 Uber credits (require enrollment). Welcome offer is personalized: as high as 100,000 points after $8,000 in 6 months, and it is not scored.",
       bestFor: "Family that eats out + buys groceries on card"
     },
     {
@@ -139,7 +139,7 @@
       currency: "Cap One Miles",
       cppCash: 0.01, cppPortal: 0.01, cppTransfer: 0.0145,
       mults: { dining: 2, groceries: 2, gas: 2, travel: 2, other: 2 },
-      perks: "Simple flat-rate, no category to track",
+      perks: "Simple flat-rate, no category to track. Limited-time $300 Capital One Travel hotel and vacation-rental credit in the first cardholder year (issuer page, December 5, 2026).",
       bestFor: "Set-and-forget single card"
     },
     {
@@ -286,10 +286,10 @@
   // Sources: AAA Your Driving Costs 2025 edition (13.00¢/mi fuel + 11.04¢/mi maintenance,
   //          77¢/mi all-in at 15k mi/yr; 2026 edition not yet published),
   //          IRS mileage rate 76¢/mi for Jul 1-Dec 31, 2026, AAA national average
-  //          regular gas $4.28/gal on Oct 20, 2026 (gasprices.aaa.com, $4.2786)
+  //          regular gas $3.4795/gal on Dec 5, 2026 (gasprices.aaa.com)
   // ----------------------------------------------------------------
   var ROADTRIP = {
-    avgGasPrice: 4.28,               // AAA national average regular Oct 20, 2026 (gasprices.aaa.com, $4.2786). Next refresh November 2026.
+    avgGasPrice: 3.48,               // AAA national average regular Dec 5, 2026 (gasprices.aaa.com, $3.4795). Next refresh March 2027.
     mpgByVehicle: {
       compact: 32, sedan: 28, suv: 22, minivan: 24, truck: 18, ev: 105 // EV MPGe
     },
@@ -324,7 +324,7 @@
       ticketAdultPerDay: 160,        // Mid-season avg (also 4-day promo: $109)
       ticketChildPerDay: 155,
       mealPerPersonPerDay: 110,      // QS+TS combo, ~Disney inflated pricing
-      llPerPersonPerDay: 27,         // Lightning Lane Multi Pass — matches DISNEY.lightningLanePerDay (Aug 2026 actuals $16-$32)
+      llPerPersonPerDay: 27,         // Planning blend. See DISNEY.lightningLanePerDay. Captured second-half 2026 range about $15–$45.
       parkingPerDay: 0,              // Free for resort guests (day guests pay $35/day as of May 2026)
       transferRoundTrip: 130,        // Mears Connect party of 4
       souvenirBudget: 200,
@@ -491,19 +491,19 @@
 
   // ---- Theme Parks Expanded (23 parks) ----
   var THEMEPARKS_EXPANDED = {
-    disney_wdw: { label:"Walt Disney World", location:"Orlando, FL", ticketAdultPerDay:140, mealPerPersonPerDay:75, hotelOnPropAvg:340, offsiteHotelAvg:185, parkingPerDay:35, note:"1-Day ticket from $119/day (date-based). 4-Park Magic Ticket from $99.75/day; valid May 26–Sep 26, 2026. On-site ranges value ($100–160/night) to delu" },
+    disney_wdw: { label:"Walt Disney World", location:"Orlando, FL", ticketAdultPerDay:140, mealPerPersonPerDay:75, hotelOnPropAvg:340, offsiteHotelAvg:185, parkingPerDay:35, note:"1-day 1-park adult $119–$229 before tax on dates on sale Dec 5, 2026 through Dec 31, 2027. The May 26–Sep 26, 2026 4-Park Magic Ticket window has ended. On-site ranges value ($100–160/night) to delu" },
     disneyland: { label:"Disneyland Resort", location:"Anaheim, CA", ticketAdultPerDay:130, mealPerPersonPerDay:80, hotelOnPropAvg:450, offsiteHotelAvg:180, parkingPerDay:35, note:"1-Day ticket tiered pricing, estimated average ~$130; YouTube data April 2026 shows $129 for that date. 3-Day Park Hopper CA resident deal $83/day ($2" },
     universal_orlando: { label:"Universal Orlando Resort (3-Park: Studios + Islands + Epic Universe)", location:"Orlando, FL", ticketAdultPerDay:130, mealPerPersonPerDay:65, hotelOnPropAvg:260, offsiteHotelAvg:165, parkingPerDay:30, note:"Universal Epic Universe opened May 2025. 1-Day ticket range; 3-Day/4-Day/5-Day multi-park tickets include all three parks. On-site from ~$90–100/night" },
     universal_hollywood: { label:"Universal Studios Hollywood", location:"Universal City, CA", ticketAdultPerDay:130, mealPerPersonPerDay:65, hotelOnPropAvg:350, offsiteHotelAvg:175, parkingPerDay:40, note:"Gate price $159/adult. Authorized reseller (aRes Travel) from $101.47/adult. 2-Day General Admission $194 gate. General parking $40 (before 5pm). SUPE" },
-    seaworld_orlando: { label:"SeaWorld Orlando", location:"Orlando, FL", ticketAdultPerDay:100, mealPerPersonPerDay:50, hotelOnPropAvg:0, offsiteHotelAvg:165, parkingPerDay:30, note:"Single-Day ticket starting from $59.99 (date-selected) to gate price $147.99. Any-Day ticket $97.99 online. Memorial Day sale pricing as low as $59.99" },
+    seaworld_orlando: { label:"SeaWorld Orlando", location:"Orlando, FL", ticketAdultPerDay:100, mealPerPersonPerDay:50, hotelOnPropAvg:0, offsiteHotelAvg:165, parkingPerDay:30, note:"Single-Day ticket starting from $59.99 (date-selected) to gate price $147.99. Any-Day ticket $97.99 online. The 2026 Memorial Day sale (ended) listed some dates as low as $59.99" },
     busch_gardens_tampa: { label:"Busch Gardens Tampa Bay", location:"Tampa, FL", ticketAdultPerDay:95, mealPerPersonPerDay:50, hotelOnPropAvg:0, offsiteHotelAvg:155, parkingPerDay:25, note:"Single-Day ticket from $59.99 (date-selected) to gate $147.99. Any-Day ticket $94.99. Fun Card (unlimited 2026) $99.99 online." },
-    busch_gardens_williamsburg: { label:"Busch Gardens Williamsburg", location:"Williamsburg, VA", ticketAdultPerDay:90, mealPerPersonPerDay:50, hotelOnPropAvg:0, offsiteHotelAvg:145, parkingPerDay:20, note:"Single-Day from $61.99 (date-selected) to gate $121.99. Any-Day ticket $91.99. Fun Card (Jan–Sep) $99.99." },
+    busch_gardens_williamsburg: { label:"Busch Gardens Williamsburg", location:"Williamsburg, VA", ticketAdultPerDay:90, mealPerPersonPerDay:50, hotelOnPropAvg:0, offsiteHotelAvg:145, parkingPerDay:20, note:"Single-Day from $61.99 (date-selected) to gate $121.99. Any-Day ticket $91.99. Fun Card (Jan–Sep 2026) has ended; that price was $99.99." },
     six_flags_magic_mountain: { label:"Six Flags Magic Mountain", location:"Valencia, CA", ticketAdultPerDay:65, mealPerPersonPerDay:45, hotelOnPropAvg:0, offsiteHotelAvg:140, parkingPerDay:30, note:"Online advance pricing from ~$35. Gate price ~$90. 2026 Gold Pass $89–120. Now part of Six Flags/Cedar Fair merged entity." },
     six_flags_great_adventure: { label:"Six Flags Great Adventure", location:"Jackson, NJ", ticketAdultPerDay:60, mealPerPersonPerDay:45, hotelOnPropAvg:0, offsiteHotelAvg:130, parkingPerDay:25, note:"Park Ticket from $45 online; gate price $90. Includes Wild Safari and Hurricane Harbor. 2026 Gold Pass $89 online." },
     cedar_point: { label:"Cedar Point", location:"Sandusky, OH", ticketAdultPerDay:75, mealPerPersonPerDay:50, hotelOnPropAvg:220, offsiteHotelAvg:130, parkingPerDay:25, note:"Single-day from $52 online; gate $105. 2026 Gold Pass $150 online (gate $195). Resort guest special: $29/ticket. Now part of Cedar Fair/Six Flags merg" },
     kings_island: { label:"Kings Island", location:"Mason, OH", ticketAdultPerDay:65, mealPerPersonPerDay:45, hotelOnPropAvg:200, offsiteHotelAvg:120, parkingPerDay:20, note:"Part of Cedar Fair/Six Flags merged company. Pricing benchmarked to Cedar Point with modest discount for smaller park." },
-    hersheypark: { label:"Hersheypark", location:"Hershey, PA", ticketAdultPerDay:75, mealPerPersonPerDay:50, hotelOnPropAvg:240, offsiteHotelAvg:140, parkingPerDay:25, note:"1-Day Any Day Ticket $59.99 online (current sale, normally $89.95 gate price). Hershey Lodge on-site from $179/night; Hotel Hershey from $299/night." },
-    dollywood: { label:"Dollywood", location:"Pigeon Forge, TN", ticketAdultPerDay:90, mealPerPersonPerDay:50, hotelOnPropAvg:350, offsiteHotelAvg:160, parkingPerDay:20, note:"1-Day Pick-A-Day from $65–$94.99; Any-Day ticket $99.99. Gate $94.99–$99.99. Season Pass from $169.99. Limited spring 2026 sale: everyone pays kids' p" },
+    hersheypark: { label:"Hersheypark", location:"Hershey, PA", ticketAdultPerDay:75, mealPerPersonPerDay:50, hotelOnPropAvg:240, offsiteHotelAvg:140, parkingPerDay:25, note:"1-Day Any Day Ticket was $59.99 online in a 2026 sale we have not rechecked (gate was listed at $89.95). Confirm on Hersheypark. Hershey Lodge on-site from $179/night; Hotel Hershey from $299/night." },
+    dollywood: { label:"Dollywood", location:"Pigeon Forge, TN", ticketAdultPerDay:90, mealPerPersonPerDay:50, hotelOnPropAvg:350, offsiteHotelAvg:160, parkingPerDay:20, note:"1-Day Pick-A-Day from $65–$94.99; Any-Day ticket $99.99. Gate $94.99–$99.99. Season Pass from $169.99. Spring 2026 kids' sale has ended. Earlier note: everyone pays kids' p" },
     knotts_berry_farm: { label:"Knott's Berry Farm", location:"Buena Park, CA", ticketAdultPerDay:75, mealPerPersonPerDay:45, hotelOnPropAvg:0, offsiteHotelAvg:145, parkingPerDay:20, note:"Park Ticket from $65 online; gate $110. 2026 Season Pass $120 online (gate $215). Discount third-party tickets from ~$60 (FunEx)." },
     legoland_florida: { label:"LEGOLAND Florida", location:"Winter Haven, FL", ticketAdultPerDay:75, mealPerPersonPerDay:45, hotelOnPropAvg:230, offsiteHotelAvg:130, parkingPerDay:35, note:"BOGO ticket sale: 2 tickets from $129. Annual Pass from $199. Hotel from $167/person/night (limited offer). Standard parking $35." },
     legoland_california: { label:"LEGOLAND California", location:"Carlsbad, CA", ticketAdultPerDay:80, mealPerPersonPerDay:45, hotelOnPropAvg:280, offsiteHotelAvg:160, parkingPerDay:25, note:"Pricing benchmarked to LEGOLAND Florida with slight SoCal premium." },
@@ -584,28 +584,28 @@
 
   // ---- Points Programs Expanded (32) ----
   var POINTS_EXPANDED = {
-    chase_ur: { label:"Chase Ultimate Rewards", cash:1.0, portal:1.0, transfer:1.5, tpg:2.05, source:"FM RRV May 2026 (portal floor 1¢)" },
-    amex_mr: { label:"American Express Membership Rewards", cash:0.6, portal:1.0, transfer:1.5, tpg:2.0, source:"FM RRV May 2026" },
-    bilt: { label:"Bilt Rewards", cash:0.55, portal:1.25, transfer:1.55, tpg:2.2, source:"FM RRV May 2026" },
-    capital_one: { label:"Capital One Rewards", cash:1.0, portal:1.0, transfer:1.45, tpg:1.85, source:"FM RRV May 2026" },
-    citi_ty: { label:"Citi ThankYou Rewards", cash:0.5, portal:1.0, transfer:1.5, tpg:1.9, source:"FM RRV Aug 2026" },
-    wells_fargo: { label:"Wells Fargo Rewards", cash:1.0, portal:1.0, transfer:null, tpg:1.75, source:"TPG May 2026" },
+    chase_ur: { label:"Chase Ultimate Rewards", cash:1.0, portal:1.0, transfer:1.5, tpg:2.1, source:"TPG Dec 1, 2026 (up from 2.05). Transfer floor is FM RRV, not re-checked Dec 5. Portal floor 1¢ on new points." },
+    amex_mr: { label:"American Express Membership Rewards", cash:0.6, portal:1.0, transfer:1.5, tpg:2.0, source:"TPG Dec 1, 2026 still 2.0¢. Transfer floor is FM RRV, not re-checked Dec 5." },
+    bilt: { label:"Bilt Rewards", cash:0.55, portal:1.25, transfer:1.55, tpg:2.2, source:"TPG Dec 1, 2026 still 2.2¢. Transfer floor is FM RRV, not re-checked Dec 5." },
+    capital_one: { label:"Capital One Rewards", cash:1.0, portal:1.0, transfer:1.45, tpg:1.85, source:"TPG Dec 1, 2026 still 1.85¢. Transfer floor is FM RRV, not re-checked Dec 5." },
+    citi_ty: { label:"Citi ThankYou Rewards", cash:0.5, portal:1.0, transfer:1.5, tpg:1.95, source:"TPG Dec 1, 2026. Transfer floor is FM RRV, not re-checked Dec 5." },
+    wells_fargo: { label:"Wells Fargo Rewards", cash:1.0, portal:1.0, transfer:null, tpg:1.8, source:"TPG Dec 1, 2026" },
     hyatt: { label:"World of Hyatt", cash:0.5, portal:null, transfer:1.5, tpg:1.65, source:"FM RRV Aug 2026" },
-    american_aadvantage: { label:"American Airlines AAdvantage", cash:1.0, portal:null, transfer:1.4, tpg:1.6, source:"FM RRV Aug 2026" },
-    united_mileageplus: { label:"United MileagePlus", cash:1.0, portal:null, transfer:1.3, tpg:1.35, source:"FM RRV Aug 2026" },
+    american_aadvantage: { label:"American Airlines AAdvantage", cash:1.0, portal:null, transfer:1.4, tpg:1.45, source:"TPG Dec 1, 2026. Transfer floor is the older FM figure, not re-checked Dec 5." },
+    united_mileageplus: { label:"United MileagePlus", cash:1.0, portal:null, transfer:1.3, tpg:1.2, source:"TPG Dec 1, 2026. Transfer floor is the older FM figure, not re-checked Dec 5." },
     jetblue_trueblue: { label:"JetBlue TrueBlue", cash:1.0, portal:null, transfer:null, tpg:1.35, source:"TPG May 2026" },
     delta_skymiles: { label:"Delta SkyMiles", cash:1.0, portal:null, transfer:1.1, tpg:1.2, source:"FM RRV May 2026" },
     southwest_rapid_rewards: { label:"Southwest Rapid Rewards", cash:1.0, portal:null, transfer:null, tpg:1.25, source:"TPG May 2026" },
-    alaska_mileageplan: { label:"Alaska Airlines Mileage Plan (Atmos Rewards)", cash:1.0, portal:null, transfer:1.4, tpg:1.4, source:"TPG May 2026" },
+    alaska_mileageplan: { label:"Alaska Airlines Mileage Plan (Atmos Rewards)", cash:1.0, portal:null, transfer:1.4, tpg:1.6, source:"TPG Dec 1, 2026" },
     marriott_bonvoy: { label:"Marriott Bonvoy", cash:0.35, portal:null, transfer:0.73, tpg:0.8, source:"FM RRV Aug 2026" },
     hilton_honors: { label:"Hilton Honors", cash:0.35, portal:null, transfer:null, tpg:0.41, source:"FM RRV Aug 2026" },
     aeroplan: { label:"Aeroplan (Air Canada)", cash:1.0, portal:null, transfer:1.7, tpg:1.4, source:"TPG May 2026" },
-    avios: { label:"British Airways Avios / Iberia Avios", cash:1.0, portal:null, transfer:1.4, tpg:1.4, source:"TPG May 2026" },
-    flying_blue: { label:"Air France/KLM Flying Blue", cash:1.0, portal:null, transfer:1.3, tpg:1.3, source:"TPG May 2026" },
-    virgin_atlantic_flying_club: { label:"Virgin Atlantic Flying Club", cash:1.0, portal:null, transfer:1.3, tpg:1.3, source:"TPG May 2026" },
-    ana_mileage_club: { label:"ANA Mileage Club", cash:1.0, portal:null, transfer:1.4, tpg:1.4, source:"TPG May 2026" },
-    singapore_krisflyer: { label:"Singapore Airlines KrisFlyer", cash:1.0, portal:null, transfer:1.3, tpg:1.3, source:"TPG May 2026" },
-    emirates_skywards: { label:"Emirates Skywards", cash:1.0, portal:null, transfer:1.2, tpg:1.2, source:"TPG May 2026" },
+    avios: { label:"British Airways Avios / Iberia Avios", cash:1.0, portal:null, transfer:1.4, tpg:1.35, source:"TPG Dec 1, 2026" },
+    flying_blue: { label:"Air France/KLM Flying Blue", cash:1.0, portal:null, transfer:1.3, tpg:1.45, source:"TPG Dec 1, 2026" },
+    virgin_atlantic_flying_club: { label:"Virgin Atlantic Flying Club", cash:1.0, portal:null, transfer:1.3, tpg:1.5, source:"TPG Dec 1, 2026" },
+    ana_mileage_club: { label:"ANA Mileage Club", cash:1.0, portal:null, transfer:1.4, tpg:1.3, source:"TPG Dec 1, 2026" },
+    singapore_krisflyer: { label:"Singapore Airlines KrisFlyer", cash:1.0, portal:null, transfer:1.3, tpg:1.25, source:"TPG Dec 1, 2026" },
+    emirates_skywards: { label:"Emirates Skywards", cash:1.0, portal:null, transfer:1.2, tpg:1.0, source:"TPG Dec 1, 2026" },
     wyndham_rewards: { label:"Wyndham Rewards", cash:0.5, portal:null, transfer:null, tpg:0.65, source:"TPG May 2026" },
     choice_privileges: { label:"Choice Privileges", cash:0.35, portal:null, transfer:null, tpg:0.6, source:"TPG May 2026" },
     best_western_rewards: { label:"Best Western Rewards", cash:0.4, portal:null, transfer:null, tpg:0.6, source:"TPG May 2026" },
@@ -613,8 +613,8 @@
     accor_all: { label:"Accor Live Limitless (ALL)", cash:0.5, portal:null, transfer:2.0, tpg:2.0, source:"TPG May 2026" },
     radisson_rewards: { label:"Radisson Rewards", cash:0.3, portal:null, transfer:null, tpg:0.4, source:"TPG May 2026" },
     hawaiian_miles: { label:"Hawaiian Airlines HawaiianMiles", cash:0.8, portal:null, transfer:null, tpg:1.1, source:"TPG May 2026" },
-    avianca_lifemiles: { label:"Avianca LifeMiles", cash:1.0, portal:null, transfer:1.4, tpg:1.6, source:"TPG May 2026 (transfer floor is the lower figure)" },
-    turkish_miles: { label:"Turkish Airlines Miles&Smiles", cash:1.0, portal:null, transfer:1.2, tpg:1.3, source:"TPG May 2026" },
+    avianca_lifemiles: { label:"Avianca LifeMiles", cash:1.0, portal:null, transfer:1.4, tpg:1.65, source:"TPG Dec 1, 2026 (transfer floor is the lower figure)" },
+    turkish_miles: { label:"Turkish Airlines Miles&Smiles", cash:1.0, portal:null, transfer:1.2, tpg:1.1, source:"TPG Dec 1, 2026" },
     cathay_asia_miles: { label:"Cathay Asia Miles", cash:1.0, portal:null, transfer:1.2, tpg:1.3, source:"TPG May 2026" },
   };
 

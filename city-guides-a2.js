@@ -32,9 +32,9 @@
   /* Exact full-string swaps so vague Stay/Eat/Do bullets name a place or product. */
   var SWAP = {
     "Lightning Lane only if this is the crowded day and you already priced it":
-      "Lightning Lane Multi Pass on a peak Magic Kingdom or Hollywood Studios day — about $16–32, not a default",
+      "Lightning Lane Multi Pass on a peak Magic Kingdom or Hollywood Studios day — about $15–$45 before tax, not a default",
     "Lightning Lane Multi Pass only if you already priced Magic Kingdom or Hollywood Studios":
-      "Lightning Lane Multi Pass on Magic Kingdom or Hollywood Studios in a peak week — about $16–32 a person",
+      "Lightning Lane Multi Pass on Magic Kingdom or Hollywood Studios in a peak week — about $15–$45 a person before tax",
     "Beach Club or Yacht Club — walk to Epcot; club level only if you already priced it":
       "Beach Club or Yacht Club — walk to Epcot; club level is a second nightly rate",
     "Downtown Disney only if dinner is already priced — you are not driving to Santa Monica":
@@ -347,7 +347,7 @@
       cta: "Build the Disney Trip Plan on the Skyliner or bus grid — then add Hopper or Multi Pass only if the math still works.",
       tips: [
         "Skip Hopper on four nights or fewer unless you switch parks after lunch. The Hopper add-on in the calculator runs about $65–105 per ticket.",
-        "Lightning Lane Multi Pass is about $16–32 a person per day. It can earn its keep on Magic Kingdom or Hollywood Studios in peak weeks, and it is a skip in late January and mid-September.",
+        "Lightning Lane Multi Pass is about $15–$45 a person before tax per day. It can earn its keep on Magic Kingdom or Hollywood Studios in peak weeks, and it is a skip in late January and mid-September.",
         "Grocery breakfast plus a food court beats the dining plan. Typical dining in the calculator is about $215 for a party of four; a heavy signature day runs about $320.",
         "Driving to the gate adds about $35 a day in park parking. On-property bus and Skyliner guests do not pay that line.",
         "Florida lodging tax is about 12.5% on the room (All-Star resorts in Osceola County are 13.5%), and ticket sales tax is 6.5% on top. Run Trip Plan before you lock."
@@ -355,7 +355,7 @@
       money: money(
         "about $280–450/night before tax (Moderate: Caribbean Beach or Port Orleans). Value sits nearer $150–310 in the 2026 resort table; peak Deluxe is a different band.",
         "about $55–85 with grocery breakfast, a food-court lunch, and one table-service. The calculator’s party-of-four dining line runs about $130 light to $320 heavy.",
-        "1-day 1-park about $119–209 (Animal Kingdom off-peak to Magic Kingdom peak). Hopper and Lightning Lane Multi Pass are separate.",
+        "1-day 1-park about $119–$229 (Animal Kingdom off-peak to Magic Kingdom peak). Hopper and Lightning Lane Multi Pass are separate.",
         "4 nights Moderate ≈ $1,550–2,500 lodging + food for 2 before tax, tickets, and flights (orientation)."
       )
     },

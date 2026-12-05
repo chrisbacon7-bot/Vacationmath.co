@@ -186,13 +186,13 @@
       + '  <div class="card-module__grid">' + cardsHtml + '</div>'
       + '  <footer class="card-module__footer">'
       + '    <p class="card-module__disclosure">'
-      + '      Offers verified August 28, 2026'
+      + '      Offers verified December 5, 2026'
       + '      against each issuer\'s official site. Bonuses change weekly \u2014 confirm at the issuer\'s page before applying. '
       +        affSentence
       + '    </p>'
       +    bonusDisclosure
       + '    <p class="card-module__methodology">'
-      + '      <strong>How "you keep" is calculated:</strong> sign-up bonus at conservative portal redemption rates, plus category earn on this trip\'s spend, minus the first-year annual fee. Capped at the trip cost \u2014 we never claim a card pays you more than you spent. The bonus only counts if the card is open before you book and you actually meet the minimum spend in the bonus window.'
+      + '      <strong>How "you keep" is calculated:</strong> sign-up bonus at the published portal floor (1\u00a2 on new Chase points), plus category earn on this trip\'s spend, minus the first-year annual fee where that card\'s math subtracts it. Sapphire Preferred does not subtract the $95 fee. Points Boost is not scored. Capped at the trip cost \u2014 we never claim a card pays you more than you spent. The bonus only counts if the card is open before you book and you actually meet the minimum spend in the bonus window. Amex Gold\'s welcome offer is personalized and is not included.'
       + '    </p>'
       + '  </footer>'
       + '</div>';

@@ -57,7 +57,7 @@
       ),
       do: tiers(
         ["Magic Kingdom as one park day — no Park Hopper", "Disney Springs at night instead of a third gate", "Resort-hop the Skyliner after 4 p.m. — the gondola is not a ticket"],
-        ["Hollywood Studios or Epcot on the Skyliner day", "Animal Kingdom with lunch at Satu'li Canteen", "Lightning Lane Multi Pass on a peak Magic Kingdom or Studios day — about $16–32 in the calculator; 2026 captures run wider"],
+        ["Hollywood Studios or Epcot on the Skyliner day", "Animal Kingdom with lunch at Satu'li Canteen", "Lightning Lane Multi Pass on a peak Magic Kingdom or Studios day — $27 in the calculator; captured second-half 2026 prices about $15–$45 before tax"],
         ["Lightning Lane Single Pass for Rise of the Resistance, TRON, Guardians, or Flight of Passage — not inside Multi Pass", "Memory Maker, about $185 in the calculator, only if every park day is a photo day", "Hopper, about $65–105, only if you switch parks after lunch"]
       ),
       tips: [

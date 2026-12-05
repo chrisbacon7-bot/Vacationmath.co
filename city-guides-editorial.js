@@ -34,7 +34,7 @@
       ],
       days: [
         d("Magic Kingdom, then Springs", ["Rope-drop Fantasyland or Tomorrowland and stop adding parks", "Mobile-order Pecos Bill or Cosmic Ray’s; dinner at the resort food court", "Disney Springs at night — not an Epcot fireworks Hopper"]),
-        d("Skyliner to Studios or Epcot", ["Hollywood Studios from Pop, Art of Animation, or Caribbean Beach", "Multi Pass only on a peak Studios or Magic Kingdom day — about $16–32", "Back on the gondola for the resort food court"]),
+        d("Skyliner to Studios or Epcot", ["Hollywood Studios from Pop, Art of Animation, or Caribbean Beach", "Multi Pass only on a peak Studios or Magic Kingdom day — about $15–$45 before tax", "Back on the gondola for the resort food court"]),
         d("Animal Kingdom or a pool day", ["Animal Kingdom with lunch at Satu’li Canteen, or a Caribbean Beach pool day", "No Hopper. A second single-park ticket is the other choice", "Memory Maker, about $185 in the calculator, only if every park day is a photo day"])
       ],
       hidden: [
@@ -42,7 +42,7 @@
         "6.5% sales tax on tickets and on Lightning Lane",
         "$35 a day to park at the gate if you drive; resort guests do not pay that",
         "MCO transfer — Magical Express is gone; the calculator uses about $130 round trip for a family of 4",
-        "Lightning Lane about $16–32 a person and Memory Maker about $185 if you add them at the gate"
+        "Lightning Lane about $15–$45 a person before tax and Memory Maker about $185 if you add them at the gate"
       ],
       skip: [
         s("The dining plan", "The calculator’s typical food day is about $215 for four. Pay as you go."),

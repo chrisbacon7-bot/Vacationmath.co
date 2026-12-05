@@ -12,7 +12,7 @@
   function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
 
   function legacyEstimateSavings(tripTotal) {
-    var bonusValue = 75000 * 0.0125;          // CSP 75k @ 1.25¢ portal
+    var bonusValue = 75000 * 0.01;            // CSP 75k at the 1¢ Chase Travel floor (Dec 5, 2026)
     var categoryEarn = tripTotal * 0.02;
     var capped = Math.min(bonusValue + categoryEarn, tripTotal);
     return Math.max(600, Math.round(capped));

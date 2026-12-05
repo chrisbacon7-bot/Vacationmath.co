@@ -283,7 +283,7 @@
     html += "</div>";
 
     html += '<div class="result-note"><strong>What to move this week.</strong> ' + money(r.weeklyTarget) + " cash. Miss a week and you still owe it — add it to a later week. Points use the rate you selected on spend you already listed. A sign-up bonus is included only if you typed one. After you travel, log receipts in the <a href=\"/tracker\">trip expense tracker</a>.</div>";
-    html += '<div class="freshness-badge">Blended default 1.6&cent;/$ &middot; preset totals match the 2026 Disney, cruise, and all-inclusive bands &middot; next refresh October 2026</div>';
+    html += '<div class="freshness-badge">Blended default 1.6&cent;/$ &middot; preset totals match the 2026 Disney, cruise, and all-inclusive bands &middot; gas, tickets, and card floors spot-checked December 5, 2026 · next check March 2027</div>';
 
     $("results").innerHTML = html;
     $("results").classList.add("has-results");
