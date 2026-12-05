@@ -151,7 +151,7 @@ ${body}
 <script>window.VM_CITY_GUIDE_ID = ${JSON.stringify(g.id)};</script>
 <script src="../city-guide.js?${CACHE}"></script>
 <script src="../main.js"></script>
-<script src="../site-nav.js?v20260913h" defer></script>
+<script src="../site-nav.js?v20261205a" defer></script>
 <script src="../nav-fix.js" defer></script>
 <script src="../analytics.js" defer></script>
 </body>

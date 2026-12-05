@@ -120,7 +120,7 @@
     var resortKey = $("resort").value;
     var season = $("season").value;
     var diningKey = $("dining").value;
-    var kidsEatFree = ($("kids-eat-free") || { checked: true }).checked;
+    var kidsEatFree = ($("kids-eat-free") || { checked: false }).checked;
     var roomPromo = parseInt((($("room-promo") || {}).value) || 0, 10) || 0;
     var premierOn = ($("ll-premier") || { checked: false }).checked;
     var premierPark = (($("ll-premier-park") || {}).value) || "magic-kingdom";

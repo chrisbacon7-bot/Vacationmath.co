@@ -81,6 +81,11 @@
     { href: '/blog/caribbean-cruise-fares-2027', label: 'Issue #24 · Caribbean Cruise Fares' },
     { href: '/blog/black-friday-travel-deals-2026', label: 'Issue #25 · Black Friday Travel Deals' },
     { href: '/blog/what-points-are-worth-2026', label: 'Issue #26 · What Points Are Worth' },
+    { href: '/blog/year-end-card-credits-2026', label: 'Issue #27 · Year-End Card Credits' },
+    { href: '/blog/airline-bag-fees-family-of-four-2026', label: 'Issue #28 · Airline Bag Fees' },
+    { href: '/blog/disney-kids-free-dining-ends-2027', label: 'Issue #29 · Disney Kids Dining 2027' },
+    { href: '/blog/save-for-2027-trip-monthly-math', label: 'Issue #30 · Save for a 2027 Trip' },
+    { href: '/blog/cruise-wave-season-2027-deal-math', label: 'Issue #31 · Wave Season 2027' },
     { href: '/blog/flying-home-christmas-new-year-2026', label: 'Holiday Guide · Flying Home for Christmas' }
   ];
 
@@ -239,6 +244,7 @@
 
   const RELATED_ARTICLES = {
     '/disney': [
+      { href: '/blog/disney-kids-free-dining-ends-2027', label: 'Disney kids dining 2027' },
       { href: '/blog/disney-christmas-party-math-2026', label: 'Disney Christmas Party math 2026' },
       { href: '/blog/lightning-lane-multi-pass-math-2026', label: 'Lightning Lane Multi Pass math 2026' },
       { href: '/blog/disney-fall-room-promo-math-2026', label: 'Disney fall room promo math 2026' },
@@ -256,6 +262,7 @@
       { href: '/guides/hidden-costs-disney-world', label: 'Hidden costs of Disney World' }
     ],
     '/cruise': [
+      { href: '/blog/cruise-wave-season-2027-deal-math', label: 'Cruise wave season 2027' },
       { href: '/blog/caribbean-cruise-fares-2027', label: 'Caribbean cruise fares 2027' },
       { href: '/blog/hurricane-season-travel-insurance-2026', label: 'Hurricane season travel insurance 2026' },
       { href: '/blog/should-you-buy-travel-insurance-2026', label: 'Should you buy travel insurance 2026' },
@@ -274,11 +281,13 @@
       { href: '/guides/cruise-vs-all-inclusive-cost', label: 'Cruise vs all-inclusive cost' }
     ],
     '/roadtrip': [
+      { href: '/blog/airline-bag-fees-family-of-four-2026', label: 'Airline bag fees for four' },
       { href: '/blog/summer-road-trip-gas-cost-2026', label: 'Summer road trip gas cost 2026' },
       { href: '/blog/fall-travel-cost-2026', label: 'Fall travel cost 2026' },
       { href: '/blog/labor-day-travel-cost-2026', label: 'Labor Day travel cost 2026' }
     ],
     '/plan': [
+      { href: '/blog/save-for-2027-trip-monthly-math', label: 'Save for a 2027 trip monthly' },
       { href: '/blog/black-friday-travel-deals-2026', label: 'Black Friday travel deals 2026' },
       { href: '/guides#money-guides', label: 'Money guides' },
       { href: '/guides/how-much-to-budget-for-vacation', label: 'How much to budget for vacation' },
@@ -304,6 +313,7 @@
       { href: '/blog/summer-airfare-cost-2026', label: 'Summer airfare cost 2026' }
     ],
     '/points': [
+      { href: '/blog/year-end-card-credits-2026', label: 'Year-end card credits' },
       { href: '/blog/what-points-are-worth-2026', label: 'What points are worth 2026' },
       { href: '/blog/hotel-points-math-2026', label: 'Hotel points math 2026' },
       { href: '/blog/credit-card-vacation-debt-2026', label: 'Credit card vacation debt 2026' }

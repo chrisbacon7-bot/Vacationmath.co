@@ -200,8 +200,8 @@
       html += '<div class="result-note"><strong>EV depth, not a flat 5&cent; per mile.</strong> The first ' + r.evDetail.rangeMiles + ' miles of the round trip are priced at home power (' + Math.round(r.evDetail.homeRate * 100) + '&cent;/kWh, a round EIA residential rate). Miles after that battery are priced at public DC fast (' + Math.round(r.evDetail.dcRate * 100) + '&cent;/kWh). If you could charge only at home, electricity would be ' + money(r.evDetail.homeOnly) + ' instead of ' + money(r.fuelCost) + '. Wear stays at 10&cent;/mile because tires and depreciation do not disappear on an EV. A gas-price app does not run this split.</div>';
     }
     html += '<p class="result-note"><button type="button" class="vm-tool-btn" id="rt-share">Copy trip link</button> <span id="rt-share-status"></span></p>';
-    html += '<div class="result-note"><strong>What people forget to add.</strong> Driving math usually skips midway hotels, tolls, the wear on your car (yes, even on a "free" car you already own), and food at gas stations. Flying math usually skips bag fees ($70 round-trip per checked bag), the rental car at the destination, and airport parking or rideshare. Both add up.</div>';
-    html += '<div class="freshness-badge">Gas at $' + R.avgGasPrice.toFixed(2) + '/gal (AAA, October 2026) &middot; next refresh November 2026</div>';
+    html += '<div class="result-note"><strong>What people forget to add.</strong> Driving math usually skips midway hotels, tolls, the wear on your car (yes, even on a "free" car you already own), and food at gas stations. Flying math usually skips bag fees ($' + (R.avgBagFeePerWay * 2) + ' round-trip per checked bag), the rental car at the destination, and airport parking or rideshare. Both add up.</div>';
+    html += '<div class="freshness-badge">Gas at $' + R.avgGasPrice.toFixed(2) + '/gal (AAA, December 5, 2026) &middot; next refresh March 2027</div>';
 
     $("results").innerHTML = html;
     $("results").classList.add("has-results");

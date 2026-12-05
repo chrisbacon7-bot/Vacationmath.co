@@ -282,7 +282,7 @@
   };
 
   // ----------------------------------------------------------------
-  // ROAD TRIP VS FLY (October 2026)
+  // ROAD TRIP VS FLY (December 2026)
   // Sources: AAA Your Driving Costs 2025 edition (13.00¢/mi fuel + 11.04¢/mi maintenance,
   //          77¢/mi all-in at 15k mi/yr; 2026 edition not yet published),
   //          IRS mileage rate 76¢/mi for Jul 1-Dec 31, 2026, AAA national average
@@ -299,7 +299,7 @@
     // Hotel mid-trip stops on the road
     midwayHotelAvg: 152,             // Highway/interstate mid-tier. US average daily rate was $171.74 in Jul 2026 (CoStar/STR, +5.7% YoY).
     // Flight cost defaults (will be user-input)
-    avgBagFeePerWay: 35,
+    avgBagFeePerWay: 45,             // First standard checked bag, each way, domestic economy. Delta and Southwest list $45. United and American are $45 prepaid online and $50 at the airport. Four people, one bag each, round trip = $360.
     rentalCarPerDay: 83,             // US airport average $82.90/day incl. taxes, summer 2026 (+13% YoY)
     parkingPerDayAtAirport: 18,
     rideshareAirportEach: 45,
